@@ -14,4 +14,4 @@ A GitHub account and VUNetID is necessary for accessing the Organization. Instru
 3. Once joined, accessing your organization can be found under [Your Organizations](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-your-membership-in-organizations/accessing-an-organization).
 
 ## Next steps
-You're now ready to work within the Vanderbilt's GitHub Organization. Instructions for creating your repository within the Organization can be found [here]()
+You're now ready to work within the Vanderbilt's GitHub Organization. Instructions for creating your repository within the Organization can be found [here](https://github.com/The-Vanderbilt-University/vuit-repo-creation-iac)
