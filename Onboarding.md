@@ -1,0 +1,17 @@
+# Accessing Vanderbilt's GitHub Organization
+A GitHub account and VUNetID is necessary for accessing the Organization. Instructions for creating an account can be found below. If you already have a GitHub account, it can be invited to the Organization and [**Creating an Account**](#creating-an-account) can be skipped.
+
+## Creating an Account
+1. Navigate to GitHub's [account creation page](https://github.com/signup?user_email=&source=form-home-signup).
+2. Create a personal GitHub account using the following information: 
+	1. **Email**: GitHub recommends using a personal email that you will retain access to. You are welcome to use your VU email address, however access to your GitHub account can be temporarily lost if VU email access is terminated for any reason.
+	2. **Password:**: Create an appropriate password.
+	3. **Username**: Create an appropriate username.
+
+## Invitation to the Organization
+1. Fill out the [request form](https://vanderbilt.cherwellondemand.com/CherwellPortal/it?Locale=en-US&_=21256a3b) for access to The-Vanderbilt-University GitHub Organization
+2. Invitations are received via email. You will be prompted to log into your GitHub account, then log into the SSO with your VUNetID and password.
+3. Once joined, accessing your organization can be found under [Your Organizations](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-your-membership-in-organizations/accessing-an-organization).
+
+## Next steps
+You're now ready to work within the Vanderbilt's GitHub Organization. Instructions for creating your repository within the Organization can be found [here]()
