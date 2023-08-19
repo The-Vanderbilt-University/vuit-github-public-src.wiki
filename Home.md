@@ -24,7 +24,7 @@ Lots of users opt for the [git command line tool](https://git-scm.com/downloads)
 If you're getting started or just prefer a GUI client, you might try [Github Desktop](https://desktop.github.com/).
 
 
-# New to Git
+# New to Git?
 ## Git in general
 There's lots of tutorials for git and GitHub. Here's a few to get you started:  
 [Super Short](https://www.youtube.com/watch?v=hwP7WQkmECE)  
