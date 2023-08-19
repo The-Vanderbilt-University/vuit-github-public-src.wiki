@@ -3,3 +3,41 @@ Please find information below to get started.
 
 # Onboarding
 https://github.com/The-Vanderbilt-University/vuit-github-public-src/wiki/Onboarding
+
+# Create a Repository
+Once you've completed the onboarding process, you can find instructions for creating a repository here:
+https://github.com/The-Vanderbilt-University/vuit-repo-creation-iac
+
+# Repository Authentication
+Github no longer supports simple [username / password authentication](https://github.blog/changelog/2021-08-12-git-password-authentication-is-shutting-down/)n. 
+
+Multiple authentication options are available but the VUIT GitHub team recommends [Personal Access Tokens](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) or [SSH Keys](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github#ssh). 
+Personal Access Tokens are good for beginners. If you are experienced with SSH keys feel free to use them.  
+
+You can find the full documentation here: https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github
+
+# Tools / Applications
+There are [many tools](https://www.hostinger.com/tutorials/best-git-gui-clients/) that provide access to git repositories.
+Lots of folks use the command line git application. If you're getting started, you might try [Github Desktop](https://desktop.github.com/).
+
+
+# New to Git
+## Git in general
+There's lots of tutorials for git and GitHub. Here's a few to get you started:
+[Super Short](https://www.youtube.com/watch?v=hwP7WQkmECE)
+[Short](https://www.youtube.com/watch?v=v_1iqtOnUMg&t=593s)
+[Medium](https://www.youtube.com/watch?v=SWYqp7iY_Tc)
+[Long](https://youtu.be/tRZGeaHPoaw)
+
+The [GitHub documentation](https://docs.github.com/en) is quite good. 
+
+## Pull Requests
+In a nutshell, pull requests provide a workflow for merging proposed changes into protected branches. 
+They provide a _request_ mechanism for users and a _review/approval_ mechanism for repository owners. 
+
+The basic flow works like this:
+* Team (or community) members clone/branch/create pull requests on a repository.  
+* Repository owners review/comment and approve or reject changes.
+* Once approved, the proposed change (branch) is merged into the protected branch (typically main). 
+ 
+Checkout the [Github Documentation](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) for a detailed explanation.
