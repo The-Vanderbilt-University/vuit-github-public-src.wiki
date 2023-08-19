@@ -42,6 +42,7 @@ The basic flow works like this:
 * Team members clone the repository and create a branch.
 * Team members make changes on their branch. 
 * Team members push their branch and create a pull request.  
+  * The pull request is a request to pull changes into the protected branch. 
 * Repository owners review/comment and approve or reject the pull request.
 * Once approved, the proposed changes (branch) are merged into the protected branch (typically main). 
  
