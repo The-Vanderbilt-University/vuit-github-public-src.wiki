@@ -9,7 +9,7 @@ Once you've completed the onboarding process, you can find instructions for crea
 https://github.com/The-Vanderbilt-University/vuit-repo-creation-iac
 
 # Repository Authentication
-Github no longer supports simple [username / password authentication](https://github.blog/changelog/2021-08-12-git-password-authentication-is-shutting-down/)n. 
+Github no longer supports simple [username / password authentication](https://github.blog/changelog/2021-08-12-git-password-authentication-is-shutting-down/). 
 
 Multiple authentication options are available but the VUIT GitHub team recommends [Personal Access Tokens](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) or [SSH Keys](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github#ssh). 
 Personal Access Tokens are good for beginners. If you are experienced with SSH keys feel free to use them.  
