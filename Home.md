@@ -20,6 +20,7 @@ You can find the full documentation here: https://docs.github.com/en/authenticat
 There are [many tools](https://www.hostinger.com/tutorials/best-git-gui-clients/) that provide access to git repositories.
 
 Lots of users opt for the [git command line tool](https://git-scm.com/downloads) as it provides a consistent interface across many systems.
+
 If you're getting started or just prefer a GUI client, you might try [Github Desktop](https://desktop.github.com/).
 
 
