@@ -27,7 +27,7 @@ If you're getting started or just prefer a GUI client, you might try [Github Des
 ## Git in general
 There's lots of tutorials for git and GitHub. Here's a few to get you started:  
 [Super Short](https://www.youtube.com/watch?v=hwP7WQkmECE)  
-[Short](https://www.youtube.com/watch?v=v_1iqtOnUMg&t=593s)    
+[Short](https://youtu.be/v_1iqtOnUMg)    
 [Medium](https://www.youtube.com/watch?v=SWYqp7iY_Tc)   
 [Long](https://youtu.be/tRZGeaHPoaw)   
 
