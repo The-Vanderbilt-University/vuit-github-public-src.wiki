@@ -39,7 +39,7 @@ They provide a _request_ mechanism for users and a _review/approval_ mechanism f
 
 The basic flow works like this:
 * Team members clone the repository and create a branch.
-* Team members make changes on their branch. 
+* Team members make changes _on their branch_. 
 * Team members push their branch and create a pull request.  
   * The pull request is a request to pull changes into the protected branch. 
 * Repository owners review/comment and approve or reject the pull request.
