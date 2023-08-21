@@ -31,7 +31,7 @@ There's lots of tutorials for git and GitHub. Here's a few to get you started:
 [Medium](https://youtu.be/SWYqp7iY_Tc)   
 [Long](https://youtu.be/tRZGeaHPoaw)   
 
-The [GitHub documentation](https://docs.github.com/en) is quite good. 
+The [GitHub documentation](https://github.com/git-guides) is quite good. 
 
 ## Pull Requests
 Pull requests provide a workflow for merging proposed changes into protected [branches](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches). 
