@@ -43,6 +43,6 @@ The basic flow works like this:
 * Team members [commit](https://github.com/git-guides/git-commit) and [push](https://github.com/git-guides/git-push) their branch and create a pull request.  
   * The pull request is a request to pull changes into the protected [branch](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches). 
 * Repository owners review/comment and approve or reject the pull request.
-* Once approved, the proposed changes (branch) are merged into the protected branch (typically main). 
+* Once approved, the proposed changes (branch) are [merged](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request/merging-a-pull-request) into the protected branch (typically main). 
  
 Checkout the [Github Documentation](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) for a detailed explanation.
