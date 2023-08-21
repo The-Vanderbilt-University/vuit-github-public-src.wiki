@@ -38,7 +38,7 @@ Pull requests provide a workflow for merging proposed changes into protected [br
 They provide a _request_ mechanism for users and a _review/approval_ mechanism for repository owners. 
 
 The basic flow works like this:
-* Team members clone the repository and create a branch.
+* Team members [clone](https://github.com/git-guides/git-clone) the repository and create a branch.
 * Team members make changes _on their branch_. 
 * Team members push their branch and create a pull request.  
   * The pull request is a request to pull changes into the protected branch. 
