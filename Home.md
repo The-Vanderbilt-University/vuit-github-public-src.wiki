@@ -35,7 +35,7 @@ There's lots of tutorials for git and GitHub. Here's a few to get you started:
 The [GitHub documentation](https://docs.github.com/en) is quite good. 
 
 ## Pull Requests
-Pull requests provide a workflow for merging proposed changes into protected branches. 
+Pull requests provide a workflow for merging proposed changes into protected [branches](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches). 
 They provide a _request_ mechanism for users and a _review/approval_ mechanism for repository owners. 
 
 The basic flow works like this:
