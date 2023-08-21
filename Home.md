@@ -5,8 +5,7 @@ Please find information below to get started.
 https://github.com/The-Vanderbilt-University/vuit-github-public-src/wiki/Onboarding
 
 # Create a Repository
-Once you've completed the onboarding process, you can find instructions for creating a repository here:
-https://github.com/The-Vanderbilt-University/vuit-repo-creation-iac
+Once you've completed the onboarding process, you may want to [create a repository](https://github.com/The-Vanderbilt-University/vuit-repo-creation-iac).
 
 # Repository Authentication
 Github no longer supports simple [username / password authentication](https://github.blog/changelog/2021-08-12-git-password-authentication-is-shutting-down/). 
