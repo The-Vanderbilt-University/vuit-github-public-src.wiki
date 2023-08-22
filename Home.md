@@ -45,4 +45,4 @@ The basic flow works like this:
 * Repository owners review/comment and approve or reject the pull request.
 * Once approved, the proposed changes (branch) are [merged](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request/merging-a-pull-request) into the protected branch (typically main). 
  
-Checkout the [Github Documentation](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) for a detailed explanation.
+Checkout the [GitHub Documentation](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) for a detailed explanation.
