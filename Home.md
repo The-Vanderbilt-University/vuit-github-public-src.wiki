@@ -1,4 +1,4 @@
-Welcome to the Vanderbilt University Enterprise Github. 
+Welcome to the Vanderbilt University Enterprise GitHub. 
 Please find information below to get started. 
 
 # Onboarding
@@ -8,7 +8,7 @@ https://github.com/The-Vanderbilt-University/vuit-github-public-src/wiki/Onboard
 Once you've completed the onboarding process, you may want to [create a repository](https://github.com/The-Vanderbilt-University/vuit-repo-creation-iac).
 
 # Repository Authentication
-Github no longer supports simple [username / password authentication](https://github.blog/changelog/2021-08-12-git-password-authentication-is-shutting-down/). 
+GitHub no longer supports simple [username / password authentication](https://github.blog/changelog/2021-08-12-git-password-authentication-is-shutting-down/). 
 
 Multiple authentication options are available but the VUIT GitHub team recommends [Personal Access Tokens](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) or [SSH Keys](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github#ssh). 
 Personal Access Tokens are good for beginners. If you are experienced with SSH keys feel free to use them.  
@@ -20,7 +20,7 @@ There are [many tools](https://www.hostinger.com/tutorials/best-git-gui-clients/
 
 Lots of users opt for the [git command line tool](https://git-scm.com/downloads) as it provides a consistent interface across many systems.
 
-If you're getting started or just prefer a GUI client, you might try [Github Desktop](https://desktop.github.com/).
+If you're getting started or just prefer a GUI client, you might try [GitHub Desktop](https://desktop.github.com/).
 
 
 # New to Git?
