@@ -25,7 +25,5 @@ A: https://docs.github.com/en/authentication/keeping-your-account-and-data-secur
 A: https://docs.github.com/en/enterprise-cloud@latest/authentication/authenticating-with-saml-single-sign-on/authorizing-an-ssh-key-for-use-with-saml-single-sign-on
 </details>
 
-<details>
- <summary>Q: How do I create a repository?</summary>
-[VUIT Repo Creation](https://github.com/The-Vanderbilt-University/vuit-repo-creation-iac)
-</details>
+Q: How do I create a repository?</summary>
+A: [VUIT Repo Creation](https://github.com/The-Vanderbilt-University/vuit-repo-creation-iac)
