@@ -27,5 +27,5 @@ A: https://docs.github.com/en/enterprise-cloud@latest/authentication/authenticat
 
 <details>
  <summary>Q: How do I create a repository?</summary>
-A: [VUIT Repo Creation](https://github.com/The-Vanderbilt-University/vuit-repo-creation-iac)
+[VUIT Repo Creation](https://github.com/The-Vanderbilt-University/vuit-repo-creation-iac)
 </details>
