@@ -1,5 +1,5 @@
 # Accessing Vanderbilt's GitHub Organization
-A GitHub account and VUNetID is necessary for accessing the Organization. Instructions for creating an account can be found below. If you already have a GitHub account, it can be invited to the Organization and [**Creating an Account**](#creating-an-account) can be skipped.
+A GitHub account and VUNetID are necessary for accessing the Organization. Instructions for creating an account can be found below. If you already have a GitHub account, it can be invited to the Organization and [**Creating an Account**](#creating-an-account) can be skipped.
 
 ## Creating an Account
 1. Navigate to GitHub's [account creation page](https://github.com/signup?user_email=&source=form-home-signup).
