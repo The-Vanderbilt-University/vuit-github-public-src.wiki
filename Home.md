@@ -35,7 +35,7 @@ The [GitHub documentation](https://github.com/git-guides) is quite good.
 
 ## Pull Requests
 Pull requests provide a workflow for merging proposed changes into protected [branches](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches). 
-They provide a _request_ mechanism for users and a _review/approval_ mechanism for repository owners. 
+They provide a _request_ mechanism for contributors and a _review/approval_ mechanism for repository owners. 
 
 The basic flow works like this:
 * Team members [clone](https://github.com/git-guides/git-clone) the [repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories) and create a branch.
