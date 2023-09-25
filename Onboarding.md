@@ -15,5 +15,9 @@ Instructions for creating a GitHub account can be found below. If you already ha
 2. Invitations are received via email. You will be prompted to log into your GitHub account, then log into the SSO with your VUNetID and password.
 3. Once joined, The-Vanderbilt-University Organization can be found under [Your Organizations](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-your-membership-in-organizations/accessing-an-organization).
 
+### Example Email
+
+![Invitation Email](https://github.com/The-Vanderbilt-University/vuit-github-public-src/blob/main/Invitation_Email.png?raw=True "Invitation_Email")
+
 ## Next steps
 You're now ready to work within the Vanderbilt's GitHub Organization. Instructions for creating your repository within the Organization can be found [here](https://github.com/The-Vanderbilt-University/vuit-repo-creation-iac)
