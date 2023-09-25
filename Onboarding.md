@@ -1,8 +1,5 @@
 # Accessing Vanderbilt's Enterprise GitHub
-
-
-> **Both a personal GitHub account and your VUNetID are necessary for accessing the Vanderbilt Enterprise GitHub.**
-
+> **BOTH a personal GitHub account and your VUNetID are REQUIRED for accessing the Vanderbilt Enterprise GitHub.**
 
 Instructions for creating a GitHub account can be found below. If you already have a personal GitHub account, you can begin with [**Invitation to the Organization**](#invitation-to-the-organization) and [**Creating an Account**](#creating-a-github-account) can be skipped.
 
