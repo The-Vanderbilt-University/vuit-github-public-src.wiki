@@ -19,3 +19,6 @@
 | `VUIT_DOCKER_REG`                    | VUIT          | None       | DOCKER_REG         |
 | `VUIT_ADI_AWS_DEFAULT_REGION`        | VUIT          | ADI        | AWS_DEFAULT_REGION |
 | `VUIT_ADI_ADMSOL_ECS_CLUSTER_PREFIX` | VUIT          | ADI_ADMSOL | ECS_CLUSTER_PREFIX |
+
+## Team Level Secrets
+Team level secrets should be restricted to those repositories owned by the team.
