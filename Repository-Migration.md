@@ -33,6 +33,14 @@ Here's one way to migrate from an _existing_ git repository into GitHub.
    By, default, GitHub repositories are created with `main` as the default branch.
    If your project has no branch named `main`, you'll need to go into the repository settings and [update your default branch](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/renaming-a-branch).
 
+    1. Update master to main locally
+       ```
+          git branch -m master main
+          git fetch origin
+          git branch -u origin/main main
+          git remote set-head origin -a
+        ```
+
 
 
 # What now?
