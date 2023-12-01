@@ -6,7 +6,7 @@ Here's one way to migrate from an _existing_ git repository into GitHub.
 
     1. Leave this repository empty for now.
 
-       https://github.com/The-Vanderbilt-University/vuit-rep-creation-iac
+       https://github.com/The-Vanderbilt-University/vuit-repo-creation-iac
 
 1.  Create a fresh clone of your old repository
 
