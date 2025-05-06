@@ -11,7 +11,7 @@ If you already have a personal GitHub account, you can begin with [**Invitation 
 	3. **Username**: Create an appropriate username.
 
 ## Invitation to the Organization
-1. Make a [request](https://tdx.vanderbilt.edu/TDClient/33/Portal/Requests/ServiceCatalog) to be added to the `GitHub_Enterprise_Users` AD group.
+1. Make a [request](https://tdx.vanderbilt.edu/TDClient/33/Portal/Requests/ServiceDet?ID=62) to be added to the `GitHub_Enterprise_Users` AD group.
 2. Invitations are received via email. You will be prompted to log into your GitHub account, then log into the SSO with your VUNetID and password.
 3. Once joined, The-Vanderbilt-University Organization can be found under [Your Organizations](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-your-membership-in-organizations/accessing-an-organization).
 
